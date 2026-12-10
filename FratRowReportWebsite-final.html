@@ -1,0 +1,1232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#23382f">
+    <title></title>
+    <script>
+      // ============================================================
+      // EDIT ALL WEBSITE TEXT HERE — no need to edit anything below.
+      // Change the words inside quotes. Keep the keys and punctuation.
+      // For formatted text: <em> = italic, <strong> = bold, <br> = line break.
+      // Links and references can also be changed here.
+      // ============================================================
+      const CONTENT = {
+
+        // 01 — NAVIGATION & BRANDING
+        navigation: {
+          browserTitle: "Frat Row Report | Greek Life at Maryland",
+          crest: "Φϱ",
+          brandName: "Frat Row Report",
+          brandSubtitle: "Maryland · Student perspective",
+          argument: "The argument",
+          maryland: "Maryland, 2024",
+          reform: "Reform",
+          takeAction: "Resources ↗",
+          accessibilityLabel: "Page navigation"
+        },
+
+        // 02 — OPENING MAP & TITLE
+        opening: {
+          sceneDescription: "From the University of Maryland campus to Fraternity Row",
+          mapDescription: "Official UMD GIS detailed campus map, transitioning to Fraternity Row.",
+          campusIndex: "01",
+          rowIndex: "02",
+          eyebrow: "A student perspective on Greek life at UMD",
+          title: "Frat Row Report",
+          subtitle: "Greek life in college: time to consider something else?",
+          button: "Explore the argument <span>↓</span>",
+          scrollPrompt: "Scroll to Fraternity Row <b>↓</b>",
+          mapCredit: "UMD Campus GIS · Esri · Open official map ↗",
+          campus: "University of Maryland · College Park",
+          fraternityRow: "Fraternity Row · College Park",
+          mapCreditURL: "https://maps.umd.edu/map/",
+          campusMapURL: "https://maps.umd.edu/map/index.html?maponly=true&basemap=detailed&defaultpopups=false&x=-76.9418&y=38.9872&zoom=16",
+          fraternityMapURL: "https://maps.umd.edu/map/index.html?maponly=true&basemap=detailed&defaultpopups=false&x=-76.9371&y=38.98393&zoom=18",
+          campusMapMobileURL: "https://maps.umd.edu/map/index.html?maponly=true&basemap=detailed&defaultpopups=false&x=-76.9418&y=38.9872&zoom=15",
+          fraternityMapMobileURL: "https://maps.umd.edu/map/index.html?maponly=true&basemap=detailed&defaultpopups=false&x=-76.93591&y=38.98295&zoom=17",
+          mapFallback: "Open the official UMD GIS map if the embedded map does not load ↗"
+        },
+
+        // 03 — MAP COMPASS (building labels come directly from UMD GIS)
+        mapLabels: {
+          north: "N",
+          compassArrow: "↑"
+        },
+
+        // 04 — THE ARGUMENT & RESEARCH
+        argument: {
+          sectionLabel: "<span>I.</span> The argument",
+          title: "The benefits and risks of Greek life.",
+          intro: "When people think about fraternities and sororities, some students think about lifelong friendships, leadership opportunities, and traditions. However, many people now associate Greek life with images of hazing, excessive drinking, and dangerous behavior that threatens the safety of people.",
+          thesis: "Banning Greek life is not the answer. Instead, <em>individual chapters should be held accountable</em> and ensure every Terp is safe.",
+          community: {
+            label: "01 / Community",
+            title: "Networking and leadership.",
+            body: "Students can get the opportunity to take on leadership positions, organize philanthropy events, and create connections with alumni from different professions. McClain et al. found that affiliated students reported a stronger vocational identity and greater career confidence.",
+            source1: "McClain et al., 2015 ↗",
+            source1URL: "https://doi.org/10.1353/csj.2015.0005"
+          },
+          academics: {
+            label: "02 / Academics",
+            title: "Benefits are not guaranteed.",
+            body: "According to Even and Smith, the affiliation with the Greek organizations was associated with lower academic performance, especially during the pledging period, and no salary advantage.",
+            source1: "Even & Smith, 2022 ↗",
+            source1URL: "https://doi.org/10.3368/jhr.57.3.1018-9814R3"
+          },
+          safety: {
+            label: "03 / Safety",
+            title: "Alcohol abuse and safety.",
+            body: "DeSimone found that the fraternity membership was associated with drinking and drinking consequences even after controlling for the students' previous drinking behavior. According to Scott-Sheldon et al., alcohol interventions used for Greek organizations were not more effective in comparison with the control groups.",
+            source1: "DeSimone, 2009 ↗",
+            source2: "Scott-Sheldon et al., 2016 ↗",
+            source1URL: "https://doi.org/10.1111/j.1465-7295.2008.00121.x",
+            source2URL: "https://doi.org/10.1037/hea0000357"
+          }
+        },
+
+        // 05 — MARCH 2024 CASE STUDY & TIMELINE
+        maryland: {
+          sectionLabel: "<span>II.</span> A Maryland case study",
+          title: "What happened in March 2024?",
+          intro: "In March, UMD suspended the new-member activities and alcohol-related social events for 37 Interfraternity Council and Panhellenic chapters because of the reports of the concerning behavior.",
+          details: "Later, the university allowed 32 chapters to resume the activities, but the investigation of the five others continued. It caused controversy because of the fact that the suspension affected the organizations not implicated in the same conduct. At the same time, the university had the obligation to react when there were signs that the students could be in danger.",
+          takeaway: "Colleges should have a system that allows them to identify the issues early and address them individually for each chapter, not relying on the suspensions after the serious problems occur.",
+          source: "Maryland Today, March 15, 2024 ↗",
+          timelineTitle: "Explore the timeline",
+          firstDate: "March 1",
+          secondDate: "March 15",
+          note: "Each symbol represents one chapter, not a particular house or a finding of misconduct.",
+          timelineAccessibilityLabel: "Select a date",
+          totalChapters: 37,
+          releasedChapters: 32,
+          restrictedLegend: "Restrictions in place",
+          releasedLegend: "Restrictions lifted",
+          march1: "Chapters with new-member activities and alcohol-related social events suspended.",
+          march15: "Chapters allowed to resume activities. The investigation of the five others continued.",
+          sourceURL: "https://today.umd.edu/briefs/umd-lifts-suspension-of-new-member-alcohol-related-activities-for-32-fraternities-sororities"
+        },
+
+        // 06 — REFORM PROPOSALS (ALL SIX TABS)
+        reform: {
+          sectionLabel: "<span>III.</span> Proposed solutions",
+          title: "Reform and oversight.",
+          intro: "What should universities do to minimize the risks associated with Greek life while preserving its advantages?",
+          existingFramework: "The Greek chapters should be free to decide about the friendships, service, and traditions, but they should not be exempt from the policies that are supposed to protect the students. <a href=\"https://fsl.umd.edu/resources-policies/policies\" rel=\"noopener\" target=\"_blank\">UMD Chapter Experience Framework ↗</a>",
+          tabsAccessibilityLabel: "Reform proposals",
+          reformLabel: "Proposed reform",
+          marylandLabel: "Why this matters:",
+          proposals: [
+            {
+              tab: "Chapter accountability",
+              headline: "Annual approval process.",
+              explanation: "The chapters should prove their compliance with the anti-hazing policies, safe new-member process, and responsible event practices. The independent reviews, confidential feedback from the students, and the history of the policy violations should be used to determine whether the chapter deserves to be recognized. Repeated or severe violations should lead to the inability to recruit new members or organize social events, while the most dangerous ones should result in the withdrawal of university recognition.",
+              atMaryland: "This approach will shift the focus from punishing the entire Greek system for the actions of some chapters. It will establish clear expectations before the problems arise and the consequences of not meeting them."
+            },
+            {
+              tab: "Safer recruitment",
+              headline: "Reconsider recruitment and pledging.",
+              explanation: "The possible change can be the delay of the recruitment until the end of the first semester, allowing the first-year students to adapt academically and socially before joining any organization. The schools should also require the advance submission of the schedule of the new-member activities and prohibit the unsupervised activities that include punishment, forced drinking, and sleep deprivation.",
+              atMaryland: "The recruitment and pledging can make the students especially vulnerable because they seek acceptance into the new group."
+            },
+            {
+              tab: "Continuous education",
+              headline: "Education beyond a single presentation.",
+              explanation: "The universities should require continuous education that includes realistic scenarios, group discussions, and instructions on how to report the problems safely. At the social events, the students should learn the strategies to reduce the alcohol-related risks instead of getting the general warnings.",
+              atMaryland: "According to Kerschner and Allan, the video-based hazing-prevention program improved the knowledge of the students about the hazing and their intentions to intervene. These programs should be regularly evaluated instead of being treated as the final solution to the problem."
+            },
+            {
+              tab: "Transparency",
+              headline: "Accessible and understandable information.",
+              explanation: "The universities should make information accessible and understandable for the students and their families. The public report should clearly indicate which organizations were found responsible, which policies were violated, and what actions were taken.",
+              atMaryland: "If the chapter has the history of the repeated violations of the policy, it is not right that the new members should discover it only through the rumors."
+            },
+            {
+              tab: "Objective investigations",
+              headline: "Consistent reporting and investigations.",
+              explanation: "The universities need the consistent procedure of reporting and access to the investigators who can handle these cases objectively and without the influence of the chapter's reputation. The universities should investigate the claims objectively and protect the students who report them.",
+              atMaryland: "The transparency does not mean that all the allegations should be considered as proven, but it means that the serious findings cannot be concealed under the reputation of the organization."
+            },
+            {
+              tab: "Alternatives to Greek life",
+              headline: "Expand social opportunities.",
+              explanation: "The colleges can increase the funding for the student clubs, campus social events, service organizations, and leadership programs that offer similar experiences. Students who cannot afford the dues or have to work while attending college do not have the same opportunities to engage in Greek life.",
+              atMaryland: "It will not require the elimination of Greek life; it will make the joining of the chapter the choice, not the requirement to have the full college experience."
+            }
+          ]
+        },
+
+        // 07 — CLOSING MESSAGE & UMD RESOURCES
+        closing: {
+          greekLetters: "Φϱ",
+          title: "Refuse to accept dangerous traditions as the price of belonging.",
+          body: "The fraternities and sororities have a long history, and many members benefit from the friendship, leadership, and service that these organizations provide. They deserve recognition, but they cannot be the priority for the university. By requiring independent enforcement of standards from the chapters, strengthening prevention and reporting, and expanding the alternatives to Greek life, universities can preserve the useful aspects of the organizations.",
+          resourcesTitle: "Important UMD resources",
+          resources: [
+            { label: "Report hazing or get support", url: "https://hazing.umd.edu/hazing-reporting" },
+            { label: "Check chapter statuses", url: "https://fsl.umd.edu/community-chapters/chapter-statuses" },
+            { label: "DFSL policies & Chapter Experience Framework", url: "https://fsl.umd.edu/resources-policies/policies" },
+            { label: "Understand hazing", url: "https://hazing.umd.edu/about-hazing" },
+            { label: "Hazing prevention programs", url: "https://hazing.umd.edu/resources/programs" },
+            { label: "Hazing policies & transparency report", url: "https://hazing.umd.edu/policies" },
+            { label: "Connect with UMD Fraternity & Sorority Life", url: "https://fsl.umd.edu/" },
+            { label: "University of Maryland Police Department (UMPD)", url: "https://umpd.umd.edu/" }
+          ]
+        },
+
+        // 08 — SOURCES & FOOTER
+        sources: {
+          heading: "Research and UMD resources",
+          reference1: "Maryland Today Staff. <a href=\"https://today.umd.edu/briefs/umd-suspends-new-member-social-events-at-37-fraternities-and-sororities\">UMD Suspends New Member, Social Events at 37 Fraternities and Sororities</a> (March 4, 2024).",
+          reference2: "Maryland Today Staff. <a href=\"https://today.umd.edu/briefs/umd-lifts-suspension-of-new-member-alcohol-related-activities-for-32-fraternities-sororities\">UMD Lifts Suspension of New Member, Alcohol-Related Activities for 32 Fraternities, Sororities</a> (March 15, 2024).",
+          reference3: "McClain et al. <a href=\"https://doi.org/10.1353/csj.2015.0005\">Fraternity and Sorority Membership and College Student Career Development</a> (2015).",
+          reference4: "Even &amp; Smith. <a href=\"https://doi.org/10.3368/jhr.57.3.1018-9814R3\">Greek Life, Academics, and Earnings</a> (2022).",
+          reference5: "DeSimone. <a href=\"https://doi.org/10.1111/j.1465-7295.2008.00121.x\">Fraternity Membership and Drinking Behavior</a> (2009).",
+          reference6: "Scott-Sheldon et al. <a href=\"https://doi.org/10.1037/hea0000357\">Alcohol Interventions for College Students in Greek Letter Organizations</a> (2016).",
+          reference7: "Kerschner &amp; Allan. <a href=\"https://doi.org/10.1177/08862605241254140\">We Don't Haze: Testing the Effectiveness of a Video-Based Hazing Prevention Training</a> (2025).",
+          reference8: "Zimmerman et al. <a href=\"https://doi.org/10.1007/s12144-023-05520-1\" id=\"zimmerlink\">Protective Behavioral Strategies Convey Greater Protection against Alcohol-Related Problems for Members of Greek Life than Non-Members</a> (2024).",
+          reference9: "Hamilton &amp; Cheng. <a href=\"https://doi.org/10.1093/sf/sox089\">Going Greek: The Organization of Campus Life and Class-Based Graduation Gaps</a> (2018).",
+          reference10: "University of Maryland: <a href=\"https://fsl.umd.edu/resources-policies/policies\">DFSL policies and Chapter Experience Framework</a>; <a href=\"https://fsl.umd.edu/community-chapters/chapter-statuses\">Chapter statuses</a>; <a href=\"https://hazing.umd.edu/policies\">Hazing policies and transparency report</a>; <a href=\"https://hazing.umd.edu/hazing-reporting\">Reporting and support</a>; <a href=\"https://maps.umd.edu/map/\">Official UMD Campus GIS Web Map</a> (embedded detailed basemap).",
+          credit: "Beyond the Letters · Ethan Burgoon · ENGL101H · December 2026",
+          disclaimer: "Independent student project. Not an official UMD website."
+        }
+      };
+    </script>
+    <!-- END OF EDITABLE CONTENT — everything below controls layout and behavior. -->
+    <style>
+      :root {
+        --paper: #f6f1e6;
+        --ink: #242c26;
+        --green: #23382f;
+        --green2: #385243;
+        --red: #913d35;
+        --gold: #bf9a58;
+        --muted: #6a7164;
+        --line: #d8d0bf;
+        --white: #fffcf4;
+        --serif: Georgia,'Times New Roman',serif;
+        --sans: system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--paper);
+        font-family: var(--sans);
+        line-height: 1.65;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 4px;
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+      }
+      a:focus-visible,button:focus-visible {
+        outline: 3px solid #c08b41;
+        outline-offset: 4px;
+      }
+      ::selection {
+        background: #c5a36a;
+        color: #17281f;
+      }
+      header {
+        height: 68px;
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: var(--paper);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 clamp(18px,5vw,76px);
+        border-bottom: 1px solid var(--line);
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        font-weight: 750;
+        letter-spacing: .14em;
+        font-size: 11px;
+        line-height: 1.3;
+        text-transform: uppercase;
+      }
+      .crest {
+        width: 33px;
+        height: 39px;
+        display: grid;
+        place-items: center;
+        color: var(--green);
+        border: 1px solid var(--green);
+        border-radius: 2px 2px 15px 15px;
+        font-family: var(--serif);
+        font-size: 17px;
+        letter-spacing: 0;
+      }
+      .nav {
+        display: flex;
+        gap: 28px;
+        align-items: center;
+      }
+      .nav a {
+        font-size: 12px;
+        font-weight: 650;
+        text-decoration: none;
+      }
+      .nav a:hover {
+        color: var(--red);
+      }
+      .nav .action {
+        border: 1px solid var(--green);
+        padding: 8px 16px;
+      }
+      .progress {
+        position: absolute;
+        height: 3px;
+        left: 0;
+        bottom: -1px;
+        width: 0;
+        background: var(--red);
+      }
+      .scrollscene {
+        height: 225vh;
+        position: relative;
+        background: #e4e4d6;
+      }
+      .mapstage {
+        height: calc(100vh - 68px);
+        position: sticky;
+        top: 68px;
+        overflow: hidden;
+        isolation: isolate;
+      }
+      /* Official live UMD GIS views. The scroll animation is on the
+         outer frames; cross-origin GIS content is never modified. */
+      .map {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        background: #e4e4d6;
+      }
+      .gis-view {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        pointer-events: none;
+        transform-origin: 50% 50%;
+        will-change: transform, opacity;
+        background: transparent;
+      }
+      .gis-row { opacity: 0; }
+      .gis-fallback {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        font-size: 14px;
+        color: var(--green);
+        max-width: 80%;
+      }
+      .maptop, .compass {
+        pointer-events: none;
+      }
+      .mapframe {
+        position: absolute;
+        inset: 21px;
+        border: 1px solid rgba(35,56,47,.28);
+        pointer-events: none;
+      }
+      .maptop {
+        position: absolute;
+        top: 40px;
+        left: 42px;
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        color: var(--green);
+        font-size: 11px;
+        font-weight: 750;
+        letter-spacing: .15em;
+        text-transform: uppercase;
+        transition: opacity .2s;
+      }
+      .maptop span:first-child {
+        background: var(--green);
+        color: var(--paper);
+        padding: 5px 8px;
+      }
+      .compass {
+        position: absolute;
+        right: 40px;
+        top: 38px;
+        display: grid;
+        justify-items: center;
+        color: var(--green);
+        font-size: 11px;
+        font-weight: 700;
+      }
+      .compass i {
+        font-style: normal;
+        font-size: 28px;
+        line-height: 1.2;
+      }
+      .mapcredit {
+        position: absolute;
+        right: 33px;
+        bottom: 48px;
+        font-size: 10px;
+        background: #f6f1e6e6;
+        padding: 4px 8px;
+        color: #4b594e;
+      }
+      .mapcredit a {
+        text-decoration: none;
+      }
+      .intro {
+        position: absolute;
+        bottom: 52px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: var(--green);
+        color: var(--paper);
+        padding: 13px 25px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: .16em;
+        white-space: nowrap;
+      }
+      .intro b {
+        font-size: 18px;
+        font-weight: 400;
+        animation: float 1.5s infinite;
+      }
+      .heroshade {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg,#f6f1e6 0%,#f6f1e6f5 26%,#f6f1e6d8 42%,#f6f1e600 70%);
+        opacity: 0;
+        pointer-events: none;
+      }
+      .hero {
+        position: absolute;
+        left: clamp(30px,8vw,130px);
+        top: 50%;
+        transform: translateY(-42%);
+        max-width: min(580px,53vw);
+        opacity: 0;
+        pointer-events: none;
+      }
+      .hero.ready {
+        pointer-events: auto;
+      }
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: .19em;
+        text-transform: uppercase;
+        font-weight: 750;
+        color: var(--red);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .eyebrow:before {
+        content: '';
+        width: 30px;
+        height: 1px;
+        background: currentColor;
+      }
+      .hero h1 {
+        font-family: var(--serif);
+        font-weight: 400;
+        font-size: clamp(66px,8.5vw,145px);
+        line-height: .84;
+        letter-spacing: -.065em;
+        margin: 28px 0;
+      }
+      .hero h1 em {
+        font-weight: 400;
+        color: var(--red);
+        display: block;
+      }
+      .hero p {
+        max-width: 420px;
+        font-size: clamp(15px,1.5vw,21px);
+        line-height: 1.55;
+      }
+      .hero .cta {
+        display: inline-flex;
+        margin-top: 12px;
+      }
+      .cta {
+        background: var(--green);
+        border: 1px solid var(--green);
+        color: var(--paper);
+        padding: 12px 22px;
+        text-decoration: none;
+        font-weight: 650;
+        font-size: 13px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 25px;
+      }
+      .cta:hover {
+        background: #385243;
+      }
+      .cta.light {
+        color: var(--green);
+        background: var(--paper);
+        border-color: var(--paper);
+      }
+      .cta.light:hover {
+        background: #ded8c5;
+      }
+      .meander {
+        height: 18px;
+        background-color: var(--green);
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='18' viewBox='0 0 48 18'%3E%3Cpath d='M0 3H20V15H7V8H14V11H11M24 15V3H44V15H31V8H38V11H35M48 15V3' fill='none' stroke='%23bfa263' stroke-width='1.2'/%3E%3C/svg%3E");
+        opacity: .95;
+      }
+      .section {
+        padding: clamp(68px,9vw,132px) clamp(25px,8vw,125px);
+        scroll-margin-top: 67px;
+      }
+      .wrap {
+        max-width: 1220px;
+        margin: auto;
+      }
+      .kicker {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        font-size: 11px;
+        letter-spacing: .17em;
+        text-transform: uppercase;
+        color: var(--red);
+        font-weight: 700;
+        margin-bottom: 22px;
+      }
+      .kicker span {
+        font-family: var(--serif);
+        font-size: 16px;
+        letter-spacing: 0;
+      }
+      .kicker:after {
+        content: '';
+        width: 55px;
+        height: 1px;
+        background: currentColor;
+      }
+      h2 {
+        font: 400 clamp(40px,5.3vw,76px)/1.06 var(--serif);
+        letter-spacing: -.045em;
+        margin: 0 0 25px;
+      }
+      h3 {
+        font: 400 27px/1.22 var(--serif);
+        margin: 0 0 12px;
+      }
+      .lead {
+        font-size: 19px;
+        line-height: 1.6;
+        max-width: 680px;
+        color: #515c50;
+      }
+      .split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: clamp(36px,7vw,105px);
+        align-items: start;
+      }
+      .argument {
+        border-left: 2px solid var(--red);
+        padding-left: 25px;
+        font-family: var(--serif);
+        font-size: clamp(24px,3vw,39px);
+        line-height: 1.28;
+        margin: 10px 0 0;
+      }
+      .argument em {
+        color: var(--red);
+      }
+      .tiny {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .source {
+        font-size: 11px;
+        font-weight: 650;
+        color: var(--muted);
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 0;
+        margin-top: 46px;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+      .evidence {
+        padding: 25px 26px 25px 0;
+        border-right: 1px solid var(--line);
+      }
+      .evidence+.evidence {
+        padding-left: 26px;
+      }
+      .evidence:last-child {
+        border: 0;
+      }
+      .evidence .num {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 25px;
+        color: var(--red);
+        margin-bottom: 22px;
+      }
+      .evidence p {
+        font-size: 15px;
+        color: #555d51;
+        margin: 0 0 12px;
+      }
+      .dark {
+        background: var(--green);
+        color: var(--paper);
+      }
+      .dark .kicker {
+        color: #d7ba81;
+      }
+      .dark .lead,.dark .tiny {
+        color: #c5cfc0;
+      }
+      .case {
+        display: grid;
+        grid-template-columns: 1fr 1.13fr;
+        gap: clamp(32px,7vw,95px);
+        align-items: center;
+      }
+      .datebuttons {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 20px 0;
+      }
+      .datebuttons button {
+        background: transparent;
+        color: #eae9da;
+        border: 1px solid #718578;
+        padding: 8px 16px;
+        font-size: 13px;
+      }
+      .datebuttons button[aria-pressed=true] {
+        background: var(--paper);
+        color: var(--green);
+        border-color: var(--paper);
+      }
+      .caseboard {
+        border: 1px solid #6b7c6c;
+        padding: clamp(22px,3vw,42px);
+        background: #2a4035;
+      }
+      .caseboard .big {
+        font: 400 clamp(70px,9vw,122px)/.9 var(--serif);
+        letter-spacing: -.07em;
+        color: #f6e8c9;
+      }
+      .caseboard .big small {
+        font: 400 26px var(--serif);
+        letter-spacing: 0;
+        color: #b6c3b3;
+      }
+      .caseboard .casecaption {
+        margin: 16px 0;
+        color: #e5e5d5;
+        min-height: 56px;
+      }
+      .dots {
+        display: grid;
+        grid-template-columns: repeat(10,1fr);
+        gap: 9px;
+        margin: 22px 0;
+      }
+      .dot {
+        aspect-ratio: 1;
+        border: 1px solid #cdac76;
+        background: #cdac76;
+        clip-path: polygon(50% 0,100% 28%,100% 100%,0 100%,0 28%);
+        transition: background .35s,border .35s,opacity .35s;
+      }
+      .dot.cleared {
+        background: #a9c1a3;
+        border-color: #a9c1a3;
+      }
+      .legend {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        font-size: 11px;
+        color: #d7dfd0;
+      }
+      .legend span {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .legend i {
+        width: 9px;
+        height: 9px;
+        background: #cdac76;
+        display: inline-block;
+      }
+      .legend .released {
+        background: #a9c1a3;
+      }
+      .dark .source {
+        color: #c5cfc0;
+      }
+      .quote {
+        margin-top: 40px;
+        padding-top: 25px;
+        border-top: 1px solid #627566;
+        font: italic 25px/1.4 var(--serif);
+        color: #eadab5;
+      }
+      .framework {
+        background: #eae5d8;
+      }
+      .reforms {
+        display: grid;
+        grid-template-columns: 1fr 1.35fr;
+        gap: 50px;
+        margin-top: 40px;
+      }
+      .reform-tabs {
+        display: flex;
+        flex-direction: column;
+        border-top: 1px solid #bdb8a7;
+      }
+      .reform-tabs button {
+        background: transparent;
+        border: 0;
+        border-bottom: 1px solid #bdb8a7;
+        padding: 19px 10px 19px 0;
+        text-align: left;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        color: var(--ink);
+        font-weight: 600;
+      }
+      .reform-tabs button .idx {
+        font: italic 22px var(--serif);
+        color: var(--red);
+        min-width: 28px;
+      }
+      .reform-tabs button .arrow {
+        margin-left: auto;
+        font-size: 20px;
+      }
+      .reform-tabs button[aria-selected=true] {
+        color: var(--red);
+      }
+      .reform-tabs button[aria-selected=true] .arrow {
+        transform: rotate(90deg);
+      }
+      .reformpanel {
+        background: var(--paper);
+        border: 1px solid #c6c0ae;
+        min-height: 340px;
+        padding: clamp(25px,4vw,50px);
+        position: relative;
+      }
+      .reformpanel .reformlabel {
+        font-size: 10px;
+        text-transform: uppercase;
+        letter-spacing: .18em;
+        color: var(--red);
+        font-weight: 750;
+      }
+      .reformpanel h3 {
+        font-size: 38px;
+        margin: 15px 0;
+      }
+      .reformpanel p {
+        color: #505b50;
+      }
+      .reformpanel .proposal {
+        padding: 18px 0 0;
+        border-top: 1px solid var(--line);
+        margin-top: 23px;
+        font-size: 14px;
+      }
+      .reformpanel .proposal b {
+        color: var(--red);
+      }
+      .existing {
+        margin-top: 28px;
+        padding: 15px 20px;
+        border-left: 2px solid var(--green);
+        font-size: 14px;
+        color: #4a584c;
+      }
+      .end {
+        scroll-margin-top: 68px;
+        background: #913d35;
+        color: var(--paper);
+        text-align: center;
+        padding: 85px 25px;
+      }
+      .end h2 {
+        max-width: 900px;
+        margin: 0 auto 24px;
+        font-size: clamp(48px,7.2vw,100px);
+      }
+      .end p {
+        max-width: 650px;
+        margin: 0 auto 26px;
+        color: #f2e1d3;
+        font-size: 17px;
+      }
+      .end .greek {
+        font-family: var(--serif);
+        font-size: 34px;
+        letter-spacing: .3em;
+        color: #e0b87b;
+        margin-bottom: 25px;
+      }
+      .closing-resources {
+        max-width: 780px;
+        margin: 40px auto 0;
+        padding-top: 28px;
+        border-top: 1px solid #f6f1e64d;
+      }
+      .closing-resources h3 {
+        font-size: 25px;
+        margin-bottom: 20px;
+      }
+      .resource-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px 18px;
+      }
+      .resource-links a {
+        padding: 12px 16px;
+        border: 1px solid #f6f1e66b;
+        font-size: 13px;
+        font-weight: 650;
+        text-decoration: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        text-align: left;
+      }
+      .resource-links a:hover {
+        background: #f6f1e6;
+        color: var(--red);
+      }
+      .end .resource-note {
+        font-size: 12px;
+        margin: 20px auto 0;
+      }
+      .sources {
+        padding: 42px clamp(25px,8vw,125px);
+        background: #eae5d8;
+      }
+      .sources details {
+        max-width: 1220px;
+        margin: auto;
+        border-bottom: 1px solid #bdb8a7;
+        padding-bottom: 18px;
+      }
+      .sources summary {
+        cursor: pointer;
+        font-weight: 650;
+        font-size: 14px;
+      }
+      .sources ol {
+        padding-left: 20px;
+        font-size: 13px;
+        line-height: 1.8;
+      }
+      .sources li {
+        padding: 5px 0;
+      }
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 22px;
+        max-width: 1220px;
+        margin: 22px auto 0;
+        font-size: 11px;
+        color: #62685d;
+      }
+      .reveal {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity .65s,transform .65s;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: none;
+      }
+      @keyframes float {
+        50% {
+          transform: translateY(5px);
+        }
+      }
+      @media(max-width:780px) {
+        header {
+          height: 60px;
+          padding: 0 18px;
+        }
+        .nav {
+          gap: 12px;
+        }
+        .nav a:not(.action) {
+          display: none;
+        }
+        .nav .action {
+          font-size: 11px;
+          padding: 7px 10px;
+        }
+        .scrollscene {
+          height: 190vh;
+        }
+        .mapstage {
+          top: 60px;
+          height: calc(100svh - 60px);
+        }
+        .mapframe {
+          inset: 13px;
+        }
+        .maptop {
+          top: 25px;
+          left: 24px;
+          font-size: 9px;
+        }
+        .compass {
+          top: 25px;
+          right: 24px;
+        }
+        .mapcredit {
+          right: 20px;
+          bottom: 43px;
+          font-size: 9px;
+        }
+        .hero {
+          left: 26px;
+          right: 25px;
+          top: 57%;
+          max-width: 100%;
+          transform: translateY(-35%);
+        }
+        .hero h1 {
+          font-size: clamp(62px,15vw,100px);
+        }
+        .hero p {
+          font-size: 16px;
+          max-width: 320px;
+        }
+        .heroshade {
+          background: linear-gradient(0deg,#f6f1e6 0%,#f6f1e6ef 37%,#f6f1e6a0 62%,transparent 95%);
+        }
+        .split,.case,.reforms {
+          grid-template-columns: 1fr;
+          gap: 28px;
+        }
+        .cards,.resource-links {
+          grid-template-columns: 1fr;
+        }
+        .evidence,.evidence+.evidence {
+          padding: 22px 0;
+          border: 0;
+          border-bottom: 1px solid var(--line);
+        }
+        .evidence:last-child {
+          border-bottom: 0;
+        }
+        .evidence .num {
+          margin-bottom: 8px;
+        }
+        .end {
+          scroll-margin-top: 60px;
+        }
+        .footer {
+          flex-direction: column;
+        }
+        .reformpanel {
+          min-height: 0;
+        }
+        .section {
+          scroll-margin-top: 60px;
+        }
+        .dots {
+          gap: 6px;
+        }
+      }
+      @media(prefers-reduced-motion:reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        * {
+          animation: none!important;
+          transition: none!important;
+        }
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+        .scrollscene {
+          height: 100vh;
+        }
+        .hero,.heroshade {
+          opacity: 1;
+        }
+        .hero {
+          pointer-events: auto;
+        }
+        .intro {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+<!-- 01 — Navigation and branding -->
+<header>
+<a class="brand" href="#top"><span aria-hidden="true" class="crest" data-text="navigation.crest"></span><span><span data-text="navigation.brandName"></span><br/><span data-text="navigation.brandSubtitle" style="color:#777d6f;font-weight:550;letter-spacing:.1em"></span></span></a>
+<nav class="nav" data-aria-label="navigation.accessibilityLabel">
+<a data-text="navigation.argument" href="#why"></a>
+<a data-text="navigation.maryland" href="#maryland"></a>
+<a data-text="navigation.reform" href="#reform"></a>
+<a class="action" data-text="navigation.takeAction" href="#act"></a>
+</nav>
+<div class="progress" id="progress"></div>
+</header>
+<main id="top">
+<!-- 02 — Campus map and opening title -->
+<section class="scrollscene" data-aria-label="opening.sceneDescription" id="scene">
+<div class="mapstage">
+<!-- Official UMD GIS map-only embeds. Both views preload so scrolling
+     does not repeatedly reload the university's map. -->
+<div id="map" class="map" role="img" data-aria-label="opening.mapDescription">
+  <a class="gis-fallback" data-href="opening.mapCreditURL" data-text="opening.mapFallback" target="_blank" rel="noopener"></a>
+  <iframe id="gisCampus" class="gis-view" title="Official UMD campus overview" tabindex="-1" aria-hidden="true" loading="eager"></iframe>
+  <iframe id="gisRow" class="gis-view gis-row" title="Official UMD Fraternity Row close-up" tabindex="-1" aria-hidden="true" loading="eager"></iframe>
+</div>
+<div class="mapframe"></div>
+<div class="maptop" id="maptop"><span id="mapindex"></span><span id="mapplace"></span></div>
+<div class="compass"><span data-text="mapLabels.north"></span><i data-text="mapLabels.compassArrow"></i></div>
+<div class="heroshade" id="shade"></div>
+<!-- Main title and subtitle -->
+<div class="hero" id="hero">
+<div class="eyebrow" data-text="opening.eyebrow"></div>
+<h1 data-html="opening.title"></h1>
+<p data-text="opening.subtitle"></p>
+<a class="cta" data-html="opening.button" href="#why" id="herolink" tabindex="-1"></a>
+</div>
+<div class="intro" data-html="opening.scrollPrompt" id="intro"></div>
+<div class="mapcredit"><a data-href="opening.mapCreditURL" data-text="opening.mapCredit" rel="noopener" target="_blank"></a></div>
+</div>
+</section>
+<div aria-hidden="true" class="meander"></div>
+<!-- 03 — The argument and research cards -->
+<section class="section" id="why">
+<div class="wrap">
+<div class="kicker" data-html="argument.sectionLabel"></div>
+<div class="split reveal">
+<div>
+<h2 data-text="argument.title"></h2>
+<p class="lead" data-text="argument.intro"></p>
+</div>
+<p class="argument" data-html="argument.thesis"></p>
+</div>
+<div class="cards reveal">
+<article class="evidence">
+<div class="num" data-text="argument.community.label"></div>
+<h3 data-text="argument.community.title"></h3>
+<p data-text="argument.community.body"></p>
+<a class="source" data-href="argument.community.source1URL" data-text="argument.community.source1" rel="noopener" target="_blank"></a>
+</article>
+<article class="evidence">
+<div class="num" data-text="argument.academics.label"></div>
+<h3 data-text="argument.academics.title"></h3>
+<p data-text="argument.academics.body"></p>
+<a class="source" data-href="argument.academics.source1URL" data-text="argument.academics.source1" rel="noopener" target="_blank"></a>
+</article>
+<article class="evidence"><div class="num" data-text="argument.safety.label"></div><h3 data-text="argument.safety.title"></h3><p data-text="argument.safety.body"></p><a class="source" data-href="argument.safety.source1URL" data-text="argument.safety.source1" rel="noopener" target="_blank"></a> · <a class="source" data-href="argument.safety.source2URL" data-text="argument.safety.source2" rel="noopener" target="_blank"></a></article>
+</div>
+<p class="tiny" data-text="argument.researchNote"></p>
+</div>
+</section>
+<!-- 04 — March 2024 timeline -->
+<section class="section dark" id="maryland">
+<div class="wrap case reveal">
+<div>
+<div class="kicker" data-html="maryland.sectionLabel"></div>
+<h2 data-text="maryland.title"></h2>
+<p class="lead" data-text="maryland.intro"></p>
+<p class="lead" data-text="maryland.details"></p>
+<p class="quote" data-text="maryland.takeaway"></p>
+<a class="source" data-href="maryland.sourceURL" data-text="maryland.source" rel="noopener" target="_blank"></a>
+</div>
+<div class="caseboard">
+<div class="eyebrow" data-text="maryland.timelineTitle" style="color:#dbc28d"></div>
+<div class="datebuttons" data-aria-label="maryland.timelineAccessibilityLabel" role="group">
+<button aria-pressed="true" data-text="maryland.firstDate" id="d1"></button>
+<button aria-pressed="false" data-text="maryland.secondDate" id="d15"></button>
+</div>
+<div class="big"><span id="caseNumber"></span><small></small></div>
+<div aria-live="polite" class="casecaption" id="caseCaption"></div>
+<div aria-hidden="true" class="dots" id="dots"></div>
+<div class="legend"><span><i></i> <span data-text="maryland.restrictedLegend"></span></span><span><i class="released"></i> <span data-text="maryland.releasedLegend"></span></span></div>
+<p class="tiny" data-text="maryland.note" style="margin-bottom:0"></p>
+</div>
+</div>
+</section>
+<!-- 05 — Reform introduction -->
+<section class="section framework" id="reform">
+<div class="wrap">
+<div class="kicker" data-html="reform.sectionLabel"></div>
+<h2 data-text="reform.title"></h2>
+<p class="lead" data-text="reform.intro"></p>
+<div class="reforms reveal">
+<div class="reform-tabs" data-aria-label="reform.tabsAccessibilityLabel" id="reformTabs" role="tablist"></div>
+<div aria-live="polite" class="reformpanel" id="reformPanel" role="tabpanel"></div>
+</div>
+<p class="existing" data-html="reform.existingFramework"></p>
+</div>
+</section>
+<!-- 06 — Closing message and UMD resources -->
+<section class="end" id="act">
+<div aria-hidden="true" class="greek" data-text="closing.greekLetters"></div>
+<h2 data-text="closing.title"></h2>
+<p data-text="closing.body"></p>
+<div class="closing-resources">
+<h3 data-text="closing.resourcesTitle"></h3>
+<div class="resource-links" id="resourceLinks"></div>
+</div>
+</section>
+<div aria-hidden="true" class="meander"></div>
+<!-- 07 — Sources and footer -->
+<section class="sources">
+<div class="footer"><span data-text="sources.credit"></span><span data-text="sources.disclaimer"></span></div>
+</section>
+</main>
+    <script>
+      // Populate all visible wording and link destinations from the editable block.
+      const readContent = path => path.split('.').reduce((value, key) => value[key], CONTENT);
+      document.title = CONTENT.navigation.browserTitle;
+      for (const el of document.querySelectorAll('[data-text]')) {
+        el.textContent = readContent(el.getAttribute('data-text'));
+      }
+      for (const el of document.querySelectorAll('[data-html]')) {
+        el.innerHTML = readContent(el.getAttribute('data-html'));
+      }
+      for (const attr of ['href', 'aria-label']) {
+        for (const el of document.querySelectorAll('[data-' + attr + ']')) {
+          el.setAttribute(attr, readContent(el.getAttribute('data-' + attr)));
+        }
+      }
+      const scene = document.getElementById('scene'), map = document.getElementById('map'), hero = document.getElementById('hero'), shade = document.getElementById('shade'), intro = document.getElementById('intro'), link = document.getElementById('herolink'), reduce = matchMedia('(prefers-reduced-motion: reduce)');
+      const clamp = (x) => Math.max(0, Math.min(1, x));
+      const smooth = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
+      let ticking = false;
+      const campusMap = document.getElementById('gisCampus');
+      const rowMap = document.getElementById('gisRow');
+      const mobileMap = matchMedia('(max-width: 779px)');
+      function setMapViews() {
+        campusMap.src = mobileMap.matches ? CONTENT.opening.campusMapMobileURL : CONTENT.opening.campusMapURL;
+        rowMap.src = mobileMap.matches ? CONTENT.opening.fraternityMapMobileURL : CONTENT.opening.fraternityMapURL;
+      }
+      setMapViews();
+      mobileMap.addEventListener('change', setMapViews);
+      function draw() {
+        const r = scene.getBoundingClientRect(), stage = scene.querySelector('.mapstage');
+        const p = reduce.matches ? 1 : clamp((stage.getBoundingClientRect().top - r.top) / Math.max(1, scene.offsetHeight - stage.offsetHeight));
+        const z = smooth((p - .05) / .70), a = smooth((p - .47) / .35), mobile = mobileMap.matches;
+        // A gentle push-in followed by a crossfade to the real GIS close-up.
+        // No scroll events are sent into the cross-origin map frames.
+        const fade = smooth((z - .22) / .56);
+        const scale = 1 + 1.35 * z;
+        campusMap.style.transform = `translate(${-(mobile ? 12 : 15) * z}%, ${-12 * z}%) scale(${scale})`;
+        campusMap.style.opacity = fade >= 1 ? 0 : 1;
+        rowMap.style.transform = `scale(${1 + .16 * (1 - z)})`;
+        rowMap.style.opacity = fade;
+        hero.style.opacity = a;
+        hero.style.transform = `translateY(${(mobile ? -35 : -50) + (1 - a) * 7}%)`;
+        hero.classList.toggle('ready', a > .65);
+        link.tabIndex = a > .65 ? 0 : -1;
+        shade.style.opacity = a;
+        intro.style.opacity = 1 - smooth(p / .3);
+        intro.style.visibility = p > .35 ? 'hidden' : 'visible';
+        document.getElementById('mapindex').textContent = p > .47 ? CONTENT.opening.rowIndex : CONTENT.opening.campusIndex;
+        document.getElementById('mapplace').textContent = p > .47 ? CONTENT.opening.fraternityRow : CONTENT.opening.campus;
+        document.getElementById('progress').style.width = `${100 * clamp(scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight))}%`;
+        ticking = false;
+      }
+      function queue() { if (!ticking) {
+          requestAnimationFrame(draw);
+          ticking = true;
+      } }
+      addEventListener('scroll', queue, { passive: true });
+      addEventListener('resize', queue);
+      draw();
+      const dots = document.getElementById('dots');
+      for (let i = 0; i < CONTENT.maryland.totalChapters; i++) {
+          const d = document.createElement('span');
+          d.className = 'dot';
+          dots.append(d);
+      }
+      function date(after) { document.getElementById('d1').setAttribute('aria-pressed', !after); document.getElementById('d15').setAttribute('aria-pressed', after); document.getElementById('caseNumber').textContent = after ? CONTENT.maryland.releasedChapters : CONTENT.maryland.totalChapters; document.getElementById('caseCaption').textContent = after ? CONTENT.maryland.march15 : CONTENT.maryland.march1; [...dots.children].forEach((d, i) => d.classList.toggle('cleared', after && i < CONTENT.maryland.releasedChapters)); }
+      document.querySelector('.big small').textContent = ' / ' + CONTENT.maryland.totalChapters;
+      date(false);
+      document.getElementById('d1').onclick = () => date(false);
+      document.getElementById('d15').onclick = () => date(true);
+      function tabs(container, panel, items, render) { let root = document.getElementById(container), out = document.getElementById(panel); const buttons = items.map((item, i) => { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.id = container + i; b.setAttribute('aria-controls', panel); b.innerHTML = container === 'reformTabs' ? `<span class="idx">0${i + 1}</span>${item.tab || item.role}<span class="arrow" aria-hidden="true">↗</span>` : item.tab || item.role; root.append(b); b.onclick = () => select(i); b.onkeydown = e => { if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'].includes(e.key)) {
+          e.preventDefault();
+          let n = e.key === 'Home' ? 0 : e.key === 'End' ? items.length - 1 : (i + (['ArrowLeft', 'ArrowUp'].includes(e.key) ? -1 : 1) + items.length) % items.length;
+          select(n);
+          buttons[n].focus();
+      } }; return b; }); function select(i) { buttons.forEach((b, j) => { b.setAttribute('aria-selected', j === i); b.tabIndex = j === i ? 0 : -1; }); out.setAttribute('aria-labelledby', buttons[i].id); render(out, items[i], i); } select(0); }
+      tabs('reformTabs', 'reformPanel', CONTENT.reform.proposals, (out, v, i) => { out.innerHTML = `<div class="reformlabel">${CONTENT.reform.reformLabel} 0${i + 1} / ${String(CONTENT.reform.proposals.length).padStart(2, "0")}</div><h3>${v.headline}</h3><p>${v.explanation}</p><div class="proposal"><b>${CONTENT.reform.marylandLabel}</b> ${v.atMaryland}</div>`; });
+      for (const resource of CONTENT.closing.resources) {
+          const a = document.createElement('a');
+          a.href = resource.url;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = resource.label;
+          const arrow = document.createElement('span');
+          arrow.textContent = '↗';
+          arrow.setAttribute('aria-hidden', 'true');
+          a.append(arrow);
+          document.getElementById('resourceLinks').append(a);
+      }
+      if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) {
+              e.target.classList.add('visible');
+              observer.unobserve(e.target);
+          } }); }, { threshold: .08 });
+          document.querySelectorAll('.reveal').forEach(e => observer.observe(e));
+      }
+      else {
+          document.querySelectorAll('.reveal').forEach(e => e.classList.add('visible'));
+      }
+    </script>
+  </body>
+</html>
